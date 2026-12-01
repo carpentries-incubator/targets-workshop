@@ -357,10 +357,10 @@ tar_make()
 + penguins_csv_file dispatched
 ✔ penguins_csv_file completed [0ms, 74 B]
 + penguins_data_raw dispatched
-✔ penguins_data_raw completed [59ms, 10.40 kB]
+✔ penguins_data_raw completed [109ms, 10.40 kB]
 + penguins_data dispatched
-✔ penguins_data completed [5ms, 1.61 kB]
-✔ ended pipeline [159ms, 3 completed, 0 skipped]
+✔ penguins_data completed [6ms, 1.61 kB]
+✔ ended pipeline [271ms, 3 completed, 0 skipped]
 ```
 
 Congratulations, you've run your first workflow with `targets`!

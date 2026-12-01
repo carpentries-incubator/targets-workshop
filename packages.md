@@ -98,12 +98,12 @@ tar_plan(
 
 ``` output
 + penguins_csv_file dispatched
-✔ penguins_csv_file completed [49ms, 74 B]
+✔ penguins_csv_file completed [91ms, 74 B]
 + penguins_data_raw dispatched
-✔ penguins_data_raw completed [59ms, 10.40 kB]
+✔ penguins_data_raw completed [102ms, 10.40 kB]
 + penguins_data dispatched
-✔ penguins_data completed [8ms, 1.49 kB]
-✔ ended pipeline [220ms, 3 completed, 0 skipped]
+✔ penguins_data completed [13ms, 1.49 kB]
+✔ ended pipeline [386ms, 3 completed, 0 skipped]
 ```
 
 This method gets around the slow-downs that may sometimes be experienced with Method 1.
@@ -140,10 +140,10 @@ tar_plan(
 + penguins_csv_file dispatched
 ✔ penguins_csv_file completed [0ms, 74 B]
 + penguins_data_raw dispatched
-✔ penguins_data_raw completed [81ms, 10.40 kB]
+✔ penguins_data_raw completed [154ms, 10.40 kB]
 + penguins_data dispatched
-✔ penguins_data completed [28ms, 1.49 kB]
-✔ ended pipeline [223ms, 3 completed, 0 skipped]
+✔ penguins_data completed [54ms, 1.49 kB]
+✔ ended pipeline [387ms, 3 completed, 0 skipped]
 ```
 
 This can be more memory efficient in some cases than loading all packages, since not every target is always made during a typical run of the workflow.
@@ -190,10 +190,10 @@ clean_penguin_data <- function(penguins_data_raw) {
 + penguins_csv_file dispatched
 ✔ penguins_csv_file completed [0ms, 74 B]
 + penguins_data_raw dispatched
-✔ penguins_data_raw completed [83ms, 10.40 kB]
+✔ penguins_data_raw completed [145ms, 10.40 kB]
 + penguins_data dispatched
-✔ penguins_data completed [26ms, 1.49 kB]
-✔ ended pipeline [202ms, 3 completed, 0 skipped]
+✔ penguins_data completed [37ms, 1.49 kB]
+✔ ended pipeline [358ms, 3 completed, 0 skipped]
 ```
 
 The benefits of this approach are that the origins of all functions is explicit, so you could browse your code (for example, by looking at its source in GitHub), and immediately know where all the functions come from.
